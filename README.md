@@ -112,6 +112,12 @@ pip install -r requirements.txt
 python app.py
 ```
 
+###  Optional: Run Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
 ---
 
 ##  Future Improvements
